@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Language: es_ES\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Trading"
+msgstr "Comercio"
+
+msgid "The skill of getting better selling margins by trading between towns. Its effect applies when the town of origin and destination are different. Newly traded items have a lock time of {1} hours during which they grant no more experience or extra cats. Selling from a pack animal's inventory grants no experience and no cat bonus."
+msgstr "La habilidad de obtener mejores márgenes de venta al comerciar entre ciudades. Su efecto se aplica cuando la ciudad de origen y destino es diferente. Los objetos recién comerciados tienen un tiempo de bloqueo de {1} horas durante el que no dan más exp ni cats extra. Vender desde el inventario de un animal de carga no da exp ni bonificación de cats."
+
+msgid "Sell price: {1}"
+msgstr "Precio de venta: {1}"
+
+msgid "Trading trade-type goods between different towns. Travelling with Trading gear worn."
+msgstr "Comerciar con bienes de tipo comercio entre diferentes ciudades. Viajar con equipo de Comercio puesto."
+
+msgid "Trading trade-type goods between different towns."
+msgstr "Comerciar con bienes de tipo comercio entre diferentes ciudades."
+
+msgid "Origin"
+msgstr "Procedencia"
+
+msgid "Crafted"
+msgstr "Fabricada"
+
+msgid "Custom"
+msgstr "Custom"
+
+msgid "Value without Trading bonus"
+msgstr "Valor sin bonif. comerciante"
+
+msgid "-Trading skill effect"
+msgstr "-Efecto en habilidad de Comercio"
+
+msgid "Lower margin of experience per sale"
+msgstr "Margen inferior de exp. por venta"
+
+msgid "Lower sale price margin, in cats. Default 50."
+msgstr "Margen inferior de precio de venta, en cats. Por defecto 50."
+
+msgid "Upper margin of experience per sale"
+msgstr "Margen superior de exp. por venta"
+
+msgid "Upper sale price margin, in cats. Default 4000."
+msgstr "Margen superior de precio de venta, en cats. Por defecto 4000."
+
+msgid "Exp. lock hours"
+msgstr "Horas de bloqueo de Exp."
+
+msgid "Game hours a stack sold in another town cannot grant Trading margin or experience again."
+msgstr "Horas de juego durante las que una pila vendida en otra ciudad no puede volver a dar margen ni experiencia de Comercio."
+
+msgid "Gear modifiers"
+msgstr "Modificadores de equipo"
+
+msgid "Worn backpacks and clothing multiply Trading for sell prices and grant slow Trading experience while moving. Turn off to keep Trading without those bonuses."
+msgstr "Las mochilas y la ropa puestas multiplican Comercio en el precio de venta y dan experiencia lenta de Comercio al moverse. Desactívalo para usar Comercio sin esos bonus."
+
+msgid "Debug logging"
+msgstr "Registro de depuración"

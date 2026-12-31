@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Language: en_GB\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Trading"
+msgstr "Trading"
+
+msgid "The skill of getting better selling margins by trading between towns. Its effect applies when the town of origin and destination are different. Newly traded items have a lock time of {1} hours during which they grant no more experience or extra cats. Selling from a pack animal's inventory grants no experience and no cat bonus."
+msgstr "The skill of getting better selling margins by trading between towns. Its effect applies when the town of origin and destination are different. Newly traded items have a lock time of {1} hours during which they grant no more experience or extra cats. Selling from a pack animal's inventory grants no experience and no cat bonus."
+
+msgid "Sell price: {1}"
+msgstr "Sell price: {1}"
+
+msgid "Trading trade-type goods between different towns. Travelling with Trading gear worn."
+msgstr "Trading trade-type goods between different towns. Travelling with Trading gear worn."
+
+msgid "Trading trade-type goods between different towns."
+msgstr "Trading trade-type goods between different towns."
+
+msgid "Origin"
+msgstr "Origin"
+
+msgid "Crafted"
+msgstr "Crafted"
+
+msgid "Custom"
+msgstr "Custom"
+
+msgid "Value without Trading bonus"
+msgstr "Value without Trading bonus"
+
+msgid "-Trading skill effect"
+msgstr "-Trading skill effect"
+
+msgid "Lower margin of experience per sale"
+msgstr "Lower margin of experience per sale"
+
+msgid "Lower sale price margin, in cats. Default 50."
+msgstr "Lower sale price margin, in cats. Default 50."
+
+msgid "Upper margin of experience per sale"
+msgstr "Upper margin of experience per sale"
+
+msgid "Upper sale price margin, in cats. Default 4000."
+msgstr "Upper sale price margin, in cats. Default 4000."
+
+msgid "Exp. lock hours"
+msgstr "Exp. lock hours"
+
+msgid "Game hours a stack sold in another town cannot grant Trading margin or experience again."
+msgstr "Game hours a stack sold in another town cannot grant Trading margin or experience again."
+
+msgid "Gear modifiers"
+msgstr "Gear modifiers"
+
+msgid "Worn backpacks and clothing multiply Trading for sell prices and grant slow Trading experience while moving. Turn off to keep Trading without those bonuses."
+msgstr "Worn backpacks and clothing multiply Trading for sell prices and grant slow Trading experience while moving. Turn off to keep Trading without those bonuses."
+
+msgid "Debug logging"
+msgstr "Debug logging"

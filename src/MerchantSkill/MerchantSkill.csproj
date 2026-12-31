@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>MerchantSkill</RootNamespace>
+    <AssemblyName>MerchantSkill</AssemblyName>
+    <MeitouPublicized>true</MeitouPublicized>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Meitou.References" Version="0.57.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="MerchantSkill.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="locale\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

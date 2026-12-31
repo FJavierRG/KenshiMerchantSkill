@@ -1,0 +1,7 @@
+{
+  "LowerSaleXpMargin": 50,
+  "UpperSaleXpMargin": 4000,
+  "LockHours": 48,
+  "GearModifiers": true,
+  "Debug": false
+}

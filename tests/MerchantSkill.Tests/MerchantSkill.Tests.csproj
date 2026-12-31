@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <MeitouGameDir>$(LOCALAPPDATA)\Meitou\versions\0.57.0</MeitouGameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit.v3" Version="3.1.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <ProjectReference Include="..\..\src\MerchantSkill\MerchantSkill.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Meitou.Simulation">
+      <HintPath>$(MeitouGameDir)\Meitou.Simulation.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Meitou.Core">
+      <HintPath>$(MeitouGameDir)\Meitou.Core.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Meitou.Data">
+      <HintPath>$(MeitouGameDir)\Meitou.Data.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="MeitouClient">
+      <HintPath>$(MeitouGameDir)\MeitouClient.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(MeitouGameDir)\0Harmony.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="CopyMeitouRuntime" AfterTargets="Build">
+    <ItemGroup>
+      <MeitouRuntime Include="$(MeitouGameDir)\Meitou.Simulation.dll" />
+      <MeitouRuntime Include="$(MeitouGameDir)\Meitou.Core.dll" />
+      <MeitouRuntime Include="$(MeitouGameDir)\Meitou.Data.dll" />
+      <MeitouRuntime Include="$(MeitouGameDir)\MeitouClient.dll" />
+      <MeitouRuntime Include="$(MeitouGameDir)\0Harmony.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(MeitouRuntime)" DestinationFolder="$(OutputPath)" SkipUnchangedFiles="true" />
+  </Target>
+</Project>
